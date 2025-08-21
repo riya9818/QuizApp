@@ -1,0 +1,186 @@
+/* LoginForm.css */
+
+/* Page container */
+.login-container {
+  min-height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  background: linear-gradient(135deg, #0a0a15 0%, #1a1a2e 100%);
+  font-family: "Inter", -apple-system, BlinkMacSystemFont, sans-serif;
+}
+
+/* Card form */
+.login-form {
+  background: rgba(24, 24, 37, 0.85);
+  border-radius: 20px;
+  padding: 48px 40px;
+  width: 380px;
+  box-shadow: 
+    0 20px 40px rgba(0, 0, 0, 0.4),
+    0 8px 16px rgba(0, 0, 0, 0.2),
+    inset 0 1px 0 rgba(255, 255, 255, 0.1);
+  backdrop-filter: blur(16px);
+  -webkit-backdrop-filter: blur(16px);
+  border: 1px solid rgba(255, 255, 255, 0.12);
+}
+
+/* Form header */
+.login-form h1 {
+  background: linear-gradient(135deg, #d6b4ff 0%, #a855f7 100%);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+  background-clip: text;
+  font-size: 1.75rem;
+  font-weight: 700;
+  margin-bottom: 8px;
+  text-align: center;
+  letter-spacing: -0.025em;
+}
+
+.login-form p {
+  color: #a1a1aa;
+  font-size: 0.95rem;
+  margin-bottom: 32px;
+  text-align: center;
+  font-weight: 400;
+}
+
+/* Form styling */
+.login-form form {
+  background: transparent;
+  border: none;
+  border-radius: 0;
+  padding: 0;
+  width: auto;
+  box-shadow: none;
+  backdrop-filter: none;
+  -webkit-backdrop-filter: none;
+}
+
+/* Input groups */
+.login-form form > div {
+  margin-bottom: 24px;
+}
+
+.login-form form > div:last-of-type {
+  margin-bottom: 0;
+}
+
+/* Labels */
+.login-form label {
+  display: block;
+  margin-bottom: 8px;
+  font-size: 0.875rem;
+  color: #e4e4e7;
+  font-weight: 500;
+  letter-spacing: 0.01em;
+}
+
+/* Inputs */
+.login-form input {
+  width: 100%;
+  padding: 14px 16px;
+  border: none;
+  border-radius: 12px;
+  background: rgba(255, 255, 255, 0.06);
+  color: #fff;
+  font-size: 0.95rem;
+  outline: none;
+  transition: all 0.25s cubic-bezier(0.4, 0, 0.2, 1);
+  border: 1px solid rgba(255, 255, 255, 0.08);
+  box-sizing: border-box;
+}
+
+.login-form input::placeholder {
+  color: rgba(161, 161, 170, 0.6);
+  font-weight: 400;
+}
+
+.login-form input:focus {
+  background: rgba(255, 255, 255, 0.1);
+  border-color: rgba(214, 180, 255, 0.4);
+  box-shadow: 
+    0 0 0 3px rgba(214, 180, 255, 0.15),
+    0 2px 8px rgba(0, 0, 0, 0.1);
+  transform: translateY(-1px);
+}
+
+/* Button */
+.login-form button {
+  width: 100%;
+  padding: 16px;
+  margin-top: 32px;
+  border: none;
+  border-radius: 12px;
+  background: linear-gradient(135deg, #6366f1 0%, #8b5cf6 50%, #a855f7 100%);
+  color: white;
+  font-size: 1rem;
+  font-weight: 600;
+  cursor: pointer;
+  transition: all 0.25s cubic-bezier(0.4, 0, 0.2, 1);
+  letter-spacing: 0.025em;
+  box-shadow: 
+    0 4px 14px rgba(99, 102, 241, 0.3),
+    0 2px 6px rgba(0, 0, 0, 0.1);
+}
+
+.login-form button:hover {
+  background: linear-gradient(135deg, #4f46e5 0%, #7c3aed 50%, #9333ea 100%);
+  transform: translateY(-2px);
+  box-shadow: 
+    0 8px 20px rgba(99, 102, 241, 0.4),
+    0 4px 12px rgba(0, 0, 0, 0.2);
+}
+
+.login-form button:active {
+  transform: translateY(0);
+  box-shadow: 
+    0 2px 8px rgba(99, 102, 241, 0.3),
+    0 1px 4px rgba(0, 0, 0, 0.1);
+}
+
+/* Additional styling for forgot password link (optional) */
+.forgot-password {
+  text-align: center;
+  margin-top: 20px;
+}
+
+.forgot-password a {
+  color: #a855f7;
+  text-decoration: none;
+  font-size: 0.875rem;
+  font-weight: 500;
+  transition: color 0.25s ease;
+}
+
+.forgot-password a:hover {
+  color: #d6b4ff;
+  text-decoration: underline;
+}
+
+/* Registration link styling (optional) */
+.register-link {
+  text-align: center;
+  margin-top: 24px;
+  padding-top: 24px;
+  border-top: 1px solid rgba(255, 255, 255, 0.08);
+}
+
+.register-link p {
+  color: #a1a1aa;
+  font-size: 0.875rem;
+  margin-bottom: 8px;
+}
+
+.register-link a {
+  color: #a855f7;
+  text-decoration: none;
+  font-weight: 600;
+  transition: color 0.25s ease;
+}
+
+.register-link a:hover {
+  color: #d6b4ff;
+  text-decoration: underline;
+}

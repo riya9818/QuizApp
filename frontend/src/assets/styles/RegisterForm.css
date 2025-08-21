@@ -1,0 +1,181 @@
+/* RegisterForm.css */
+
+/* Page container */
+.register-container {
+  min-height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  background: linear-gradient(135deg, #0a0a15 0%, #1a1a2e 100%);
+  font-family: "Inter", -apple-system, BlinkMacSystemFont, sans-serif;
+}
+
+/* Card form */
+form {
+  background: rgba(24, 24, 37, 0.85);
+  border-radius: 20px;
+  padding: 48px 40px;
+  width: 380px;
+  box-shadow: 
+    0 20px 40px rgba(0, 0, 0, 0.4),
+    0 8px 16px rgba(0, 0, 0, 0.2),
+    inset 0 1px 0 rgba(255, 255, 255, 0.1);
+  backdrop-filter: blur(16px);
+  -webkit-backdrop-filter: blur(16px);
+  border: 1px solid rgba(255, 255, 255, 0.12);
+}
+
+/* Form header */
+form h1 {
+  background: linear-gradient(135deg, #d6b4ff 0%, #a855f7 100%);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+  background-clip: text;
+  font-size: 1.75rem;
+  font-weight: 700;
+  margin-bottom: 8px;
+  text-align: center;
+  letter-spacing: -0.025em;
+}
+
+form p {
+  color: #a1a1aa;
+  font-size: 0.95rem;
+  margin-bottom: 32px;
+  text-align: center;
+  font-weight: 400;
+}
+
+/* Input groups */
+form > div {
+  margin-bottom: 24px;
+}
+
+form > div:last-of-type {
+  margin-bottom: 0;
+}
+
+/* Labels */
+label {
+  display: block;
+  margin-bottom: 8px;
+  font-size: 0.875rem;
+  color: #e4e4e7;
+  font-weight: 500;
+  letter-spacing: 0.01em;
+}
+
+/* Inputs */
+input {
+  width: 100%;
+  padding: 14px 16px;
+  border: none;
+  border-radius: 12px;
+  background: rgba(255, 255, 255, 0.06);
+  color: #fff;
+  font-size: 0.95rem;
+  outline: none;
+  transition: all 0.25s cubic-bezier(0.4, 0, 0.2, 1);
+  border: 1px solid rgba(255, 255, 255, 0.08);
+  box-sizing: border-box;
+}
+
+input::placeholder {
+  color: rgba(161, 161, 170, 0.6);
+  font-weight: 400;
+}
+
+input:focus {
+  background: rgba(255, 255, 255, 0.1);
+  border-color: rgba(214, 180, 255, 0.4);
+  box-shadow: 
+    0 0 0 3px rgba(214, 180, 255, 0.15),
+    0 2px 8px rgba(0, 0, 0, 0.1);
+  transform: translateY(-1px);
+}
+
+/* Role selection container */
+.role-selection {
+  display: flex;
+  gap: 12px;
+  margin-top: 12px;
+}
+
+/* Role selection label */
+form > div p {
+  color: #e4e4e7;
+  font-size: 0.875rem;
+  font-weight: 500;
+  margin-bottom: 12px;
+  text-align: left;
+  letter-spacing: 0.01em;
+}
+
+/* Role options */
+.role-option {
+  flex: 1;
+  padding: 14px 16px;
+  text-align: center;
+  border-radius: 12px;
+  cursor: pointer;
+  background: rgba(255, 255, 255, 0.04);
+  color: #a1a1aa;
+  font-weight: 500;
+  font-size: 0.9rem;
+  border: 1px solid rgba(255, 255, 255, 0.08);
+  transition: all 0.25s cubic-bezier(0.4, 0, 0.2, 1);
+  user-select: none;
+}
+
+.role-option:hover {
+  background: rgba(255, 255, 255, 0.08);
+  color: #e4e4e7;
+  transform: translateY(-1px);
+  border-color: rgba(255, 255, 255, 0.15);
+}
+
+.role-option.selected {
+  background: linear-gradient(135deg, #6366f1 0%, #8b5cf6 50%, #a855f7 100%);
+  color: #ffffff;
+  font-weight: 600;
+  border-color: transparent;
+  box-shadow: 
+    0 4px 12px rgba(99, 102, 241, 0.4),
+    0 2px 6px rgba(0, 0, 0, 0.1),
+    inset 0 1px 0 rgba(255, 255, 255, 0.2);
+  transform: translateY(-2px);
+}
+
+/* Button */
+button {
+  width: 100%;
+  padding: 16px;
+  margin-top: 32px;
+  border: none;
+  border-radius: 12px;
+  background: linear-gradient(135deg, #6366f1 0%, #8b5cf6 50%, #a855f7 100%);
+  color: white;
+  font-size: 1rem;
+  font-weight: 600;
+  cursor: pointer;
+  transition: all 0.25s cubic-bezier(0.4, 0, 0.2, 1);
+  letter-spacing: 0.025em;
+  box-shadow: 
+    0 4px 14px rgba(99, 102, 241, 0.3),
+    0 2px 6px rgba(0, 0, 0, 0.1);
+}
+
+button:hover {
+  background: linear-gradient(135deg, #4f46e5 0%, #7c3aed 50%, #9333ea 100%);
+  transform: translateY(-2px);
+  box-shadow: 
+    0 8px 20px rgba(99, 102, 241, 0.4),
+    0 4px 12px rgba(0, 0, 0, 0.2);
+}
+
+button:active {
+  transform: translateY(0);
+  box-shadow: 
+    0 2px 8px rgba(99, 102, 241, 0.3),
+    0 1px 4px rgba(0, 0, 0, 0.1);
+}
